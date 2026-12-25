@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Apps Praktikum Guru</title>
+<meta name="claude:search" content="Laman jualan Apps Praktikum, apps untuk guru pelatih menyiapkan RPH, jurnal, kehadiran dan e-Portfolio. Pengunjung boleh menonton contoh video animasi, mencuba game PdP, melihat harga dan mengisi borang pembelian. Hijau tua, krim dan kuning.">
+<meta name="description" content="RPH, jurnal, kehadiran, e-Portfolio, video animasi dan game PdP untuk guru pelatih, semuanya dalam satu apps.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Apps Praktikum Guru"><meta property="og:description" content="RPH, jurnal, kehadiran, e-Portfolio, video animasi dan game PdP untuk guru pelatih.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--hijau:#1c4a37;--tua:#143629;--daun:#2f7d5b;--krim:#f8f2e1;--pudina:#dcebd8;--kuning:#f9c93d;--pic:#f7cfae;--ink:#1d2f27;--lembut:#51645a}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--krim);color:var(--ink);font:400 17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,54px)}h2{font-size:clamp(29px,3.8vw,42px)}h3{font-size:22px}p{margin:0;max-width:62ch}img,video{max-width:100%;height:auto;display:block}
+.band{padding:clamp(48px,7vw,92px) max(5vw,18px)}.isi{max-width:1160px;margin:auto}.kepala{display:grid;gap:12px;margin-bottom:clamp(26px,4vw,44px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 26px;border:0;border-radius:999px;background:var(--kuning);color:var(--tua);font:700 17px Nunito,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.g{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffff88}.btn:disabled{opacity:.6;cursor:wait}
+:focus-visible{outline:3px solid #e2711d;outline-offset:3px}
+nav{position:sticky;top:0;z-index:9;background:var(--hijau);color:#fff;padding:8px max(5vw,18px)}nav .isi{display:flex;align-items:center;gap:22px}
+nav a{color:#fff;text-decoration:none;font-weight:700;padding:10px 0}nav .jenama{display:flex;align-items:center;gap:10px;margin-right:auto;font:600 20px Fredoka,sans-serif}nav img{width:42px}nav .btn{min-height:44px;padding:8px 20px;color:var(--tua);font-size:16px}
+.hero{background:var(--hijau);color:#fff;padding-top:clamp(30px,4vw,56px);padding-bottom:0;overflow:clip}.hero .isi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .kata{display:grid;gap:20px;padding-bottom:clamp(30px,5vw,70px)}.hero p{font-size:19px;color:#e3eee4}.hero .aksi{display:flex;flex-wrap:wrap;gap:12px}.hero .harga{font-weight:700;color:#fff}.hero .harga b{color:var(--kuning);font:600 30px Fredoka,sans-serif}
+.gambar{position:relative;align-self:end;height:clamp(330px,43vw,540px)}
+.skrin{position:absolute;left:0;top:4%;width:88%;border:10px solid #0d2119;border-radius:16px;overflow:hidden;box-shadow:0 26px 0 -12px #0d211966}.skrin img{width:100%}
+.gambar .fon{position:absolute;right:0;bottom:-34%;width:43%;filter:drop-shadow(0 12px 18px #0006)}
+.kerja{display:grid;gap:clamp(44px,6vw,80px)}.baris{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,70px);align-items:center}.baris:nth-child(even){grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.baris:nth-child(even) .pentas{order:2}
+.pentas{border-radius:32px;height:430px;overflow:hidden;display:grid;justify-items:center;padding-top:34px}.pentas img{width:min(270px,74%)}
+.baris h3{font-size:clamp(25px,3vw,32px);margin-bottom:18px}dl{margin:0;display:grid;gap:16px}dt{font-weight:800;font-size:18px}dd{margin:2px 0 0;color:var(--lembut)}
+.contoh{background:var(--pudina)}.mainan{background:var(--kuning)}.mainan .kecil{color:var(--ink)}.tajukgaya{margin-top:clamp(32px,4vw,48px)}.wayang{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.main{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#0d2119}.main video,.main iframe,.main>img{width:100%;height:100%;border:0;object-fit:cover}
+.main button{position:absolute;inset:0;width:100%;border:0;background:#0d211955;cursor:pointer;display:grid;place-items:center}
+.dua{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;margin-top:clamp(44px,6vw,76px)}.kepala+.dua{margin-top:0}.dua>div:last-child{display:grid;gap:14px}
+.pilih{display:grid;gap:10px}.pilih button{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;text-align:left;padding:8px;border:0;border-radius:16px;background:#fff;color:var(--ink);font:700 16px/1.3 Nunito,sans-serif;cursor:pointer}.pilih button[aria-pressed=true]{background:var(--hijau);color:#fff}.pilih img{border-radius:10px;aspect-ratio:16/9;object-fit:cover}.pilih small{display:block;font-weight:600;opacity:.8;font-size:14px}
+.gaya{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin:22px 0 0;padding:0;list-style:none}.gaya img{border-radius:12px;width:100%}.gaya li{font-weight:700;font-size:15px;text-align:center}
+.senarai{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}.senarai li{background:#fff;border-radius:999px;padding:5px 14px;font-weight:700;font-size:15px}.kecil{font-size:15px;color:var(--lembut)}
+.cara .dalam{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center}.cara video{border-radius:24px;aspect-ratio:9/16;width:100%;background:var(--hijau)}
+ol.langkah{list-style:none;counter-reset:n;margin:30px 0 24px;padding:0;display:grid;gap:20px}ol.langkah li{counter-increment:n;display:grid;grid-template-columns:46px 1fr;gap:16px}ol.langkah li::before{content:counter(n);width:46px;height:46px;border-radius:50%;background:var(--kuning);display:grid;place-items:center;font:600 21px Fredoka}ol.langkah b{font-size:18px;display:block}
+.beli{background:var(--hijau);color:#fff}.beli .dalam{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
+.bayar{display:grid;gap:18px;justify-items:start}.tag{display:flex;align-items:baseline;gap:16px;font-family:Fredoka}.tag b{font-size:76px;line-height:1;color:var(--kuning);font-weight:600}.tag s{font-size:28px;opacity:.75}
+.qr{background:#fff;color:var(--ink);border-radius:24px;padding:20px;text-align:center;width:min(300px,100%)}.qr img{width:100%;border-radius:10px}.qr b{display:block;margin-top:10px;line-height:1.3}.qr a{color:var(--daun);font-weight:800;display:inline-block;padding:10px 0 2px}
+form{background:var(--krim);color:var(--ink);border-radius:28px;padding:clamp(20px,3vw,38px);display:grid;gap:18px}label{display:grid;gap:6px;font-weight:800}label small{font-weight:600;color:var(--lembut);font-size:14px}
+input,select{font:600 17px Nunito,sans-serif;color:var(--ink);width:100%;min-height:50px;padding:10px 14px;border:2px solid #b9cbbb;border-radius:14px;background:#fff}input:focus,select:focus{border-color:var(--daun);outline:3px solid #2f7d5b44;outline-offset:0}
+input[aria-invalid=true],select[aria-invalid=true]{border-color:#c0392b}.salah{color:#a93226;font-weight:700;font-size:15px}.salah:empty{display:none}input[type=file]{padding:9px}input[type=file]::file-selector-button{font:700 15px Nunito;border:0;border-radius:10px;background:var(--pudina);color:var(--tua);padding:7px 14px;margin-right:12px}
+.penting{display:block;background:#ffe08a;border-radius:14px;padding:14px 16px;font-size:25px;line-height:1.25;font-weight:800;color:#7c1f12}.penting small{display:block;margin-top:6px;font-size:15px;line-height:1.4;font-weight:700;color:var(--ink)}
+.resit{margin:-4px 0 0;display:grid;gap:10px}.resit figcaption{font-weight:700;font-size:15px;line-height:1.45}.resit>div{background:#e9edf0;border-radius:16px;padding:16px 14px 0;display:grid;gap:12px;justify-items:center;max-width:380px;overflow:hidden}.resit>div>b{color:var(--lembut)}.resit strong{width:100%;text-align:center;background:#fff;border:4px solid #d62f2f;padding:12px 8px;font:600 21px/1.2 Fredoka,sans-serif}.resit svg{display:block;background:#fff;padding:12px 12px 0;width:214px}
+.wasap{font-weight:700}.wasap a{color:var(--daun);font-weight:800;display:inline-block;padding:4px 0}
+.pembeli{position:fixed;left:18px;bottom:18px;z-index:8;width:min(350px,calc(100vw - 36px));background:#fff;color:var(--ink);border-radius:18px;box-shadow:0 10px 30px #14362955;padding:12px 44px 12px 14px;display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;align-items:center;opacity:0;transform:translateY(24px);visibility:hidden;transition:opacity .4s,transform .4s,visibility .4s}
+.pembeli.ada{opacity:1;transform:none;visibility:visible}.pembeli svg{width:42px}.pembeli b{display:block;line-height:1.25;overflow-wrap:anywhere}.pembeli span{font-size:14px;color:var(--lembut)}.pembeli button{position:absolute;right:0;top:0;width:44px;height:44px;border:0;background:none;color:var(--lembut);font-size:22px;cursor:pointer}
+.madu{position:absolute;left:-9999px}form .btn{width:100%;background:var(--daun);color:#fff}#hasil{border-radius:16px;padding:16px 18px;background:#fbe3d3;font-weight:700}#hasil.ok{background:var(--pudina)}#hasil a{color:var(--tua)}[hidden]{display:none!important}
+details{border-bottom:2px solid #d9d3bd;padding:6px 0}summary{cursor:pointer;font:600 20px/1.3 Fredoka,sans-serif;padding:14px 0}details p{padding-bottom:16px;color:var(--lembut)}
+footer{background:var(--tua);color:#dbe8dd;padding:36px max(5vw,18px)}footer .isi{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between;font-size:15px}footer b{color:#fff;font:600 19px Fredoka}footer a{color:#fff}
+@media(min-width:601px){.main iframe{width:170%;height:170%;transform:scale(.588235);transform-origin:0 0}}
+@media(max-width:820px){nav a:not(.jenama,.btn){display:none}.hero .isi,.baris,.baris:nth-child(even),.dua,.cara .dalam,.beli .dalam{grid-template-columns:minmax(0,1fr)}.hero .kata{padding-bottom:0}.gambar{height:min(82vw,560px)}.gambar .fon{bottom:-26%}.baris:nth-child(even) .pentas{order:0}.pentas{height:370px}.cara video{max-width:300px;margin:auto}.gaya{display:flex;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x proximity}.gaya li{flex:0 0 136px;scroll-snap-align:start}}
+@media(max-width:600px){.main.game{aspect-ratio:auto;height:76svh}.main.game:has(button){height:auto;aspect-ratio:16/9}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.pembeli{transition:none}}
+</style></head><body>
+<nav><div class="isi"><a class="jenama" href="#mula"><img src="aset/ikon.png" alt="" width="42" height="42">Apps Praktikum</a><a href="#fungsi">Fungsi</a><a href="#video">Video</a><a href="#game">Game</a><a href="#cara">Cara guna</a><a class="btn" href="#beli">Beli</a></div></nav>
+
+<header class="band hero" id="mula"><div class="isi"><div class="kata">
+<h1>Semua kerja praktikum, siap dalam satu apps</h1>
+<p>RPH ikut format OUM, jurnal, kehadiran 240 jam dan e-Portfolio. Termasuk video animasi dan game untuk kelas anda.</p>
+<p class="harga"><b data-harga></b> untuk <span data-had></span> pembeli pertama. Harga biasa <span data-biasa></span>.</p>
+<div class="aksi"><a class="btn" href="#beli">Beli sekarang</a><a class="btn g" href="#game">Cuba contoh game</a></div></div>
+<div class="gambar"><div class="skrin"><img src="aset/game-padankan.webp" width="1280" height="720" alt="Game padankan haiwan dengan organ pernafasan pada skrin kelas"></div><img class="fon" src="aset/fon-utama.webp" width="596" height="1158" alt="Laman utama Apps Praktikum di telefon, dengan jadual waktu"></div>
+</div></header>
+
+<section class="band" id="fungsi"><div class="isi"><div class="kepala"><h2>Apa yang apps ini buat untuk anda</h2><p>Diatur mengikut hari anda di sekolah: sebelum kelas, semasa mengajar, dan selepas kelas.</p></div>
+<div class="kerja">
+<div class="baris"><div class="pentas" style="background:var(--pic)"><img src="aset/fon-rph.webp" width="596" height="1242" loading="lazy" alt="RPH siap dalam format OUM"></div><div><h3>Sebelum kelas: RPH dan bahan mengajar</h3><dl>
+<div><dt>Cipta RPH</dt><dd>Tiga format OUM, dalam Bahasa Melayu atau English. Muat turun sebagai Word atau PDF, dan sunting ikut gaya sendiri.</dd></div>
+<div><dt>Pilih SK dan SP terus dari DSKP</dt><dd>Sains, Matematik, Bahasa Melayu dan Pendidikan Islam, Tahun 1 hingga Tingkatan 5. Subjek lain boleh ditaip sendiri.</dd></div>
+<div><dt>Video Animasi</dt><dd>Bina video 7 gaya mengikut topik kelas anda. <a href="#video" style="color:var(--daun);font-weight:800">Tonton contoh video</a></dd></div>
+<div><dt>Game PdP</dt><dd>12 jenis game untuk dimainkan pada skrin kelas. <a href="#game" style="color:var(--daun);font-weight:800">Main contoh game</a></dd></div></dl></div></div>
+<div class="baris"><div class="pentas" style="background:var(--kuning)"><img src="aset/fon-murid.webp" width="596" height="1242" loading="lazy" alt="Senarai murid dengan tahap penguasaan"></div><div><h3>Semasa mengajar: kenali kelas anda</h3><dl>
+<div><dt>Jadual Kelas</dt><dd>Kelas hari ini terus muncul di laman utama.</dd></div>
+<div><dt>Kenali Kelas Saya</dt><dd>Simpan nama dan gambar murid, hafal nama mereka, dan pantau tahap penguasaan daripada markah.</dd></div>
+<div><dt>Galeri Evidens</dt><dd>Ambil gambar aktiviti, dan ia tersusun di tempat yang betul dalam e-Portfolio.</dd></div></dl></div></div>
+<div class="baris"><div class="pentas" style="background:var(--pudina)"><img src="aset/fon-kehadiran.webp" width="596" height="1242" loading="lazy" alt="Rekod kehadiran dan jam praktikum"></div><div><h3>Selepas kelas: jurnal dan jam praktikum</h3><dl>
+<div><dt>Jurnal Harian dan Mingguan</dt><dd>Tulis refleksi selepas kelas. Semuanya tersusun mengikut tarikh dan minggu.</dd></div>
+<div><dt>Kehadiran dan Jam</dt><dd>Jumlah jam ke arah 240 dikira automatik, dan borang kehadiran boleh dimuat turun.</dd></div>
+<div><dt>Peringatan</dt><dd>Apps mengingatkan kehadiran, RPH dan jurnal yang belum siap.</dd></div></dl></div></div>
+<div class="baris"><div class="pentas" style="background:#cfe3ee"><img src="aset/fon-portfolio.webp" width="596" height="1242" loading="lazy" alt="Senarai semak e-Portfolio"></div><div><h3>Hujung praktikum: e-Portfolio</h3><dl>
+<div><dt>e-Portfolio satu tekan</dt><dd>RPH, jurnal, kehadiran dan evidens digabungkan ikut senarai semak 14 perkara, dalam Word atau PDF.</dd></div>
+<div><dt>Google Drive</dt><dd>Simpan fail yang anda muat turun terus ke folder Drive sendiri.</dd></div>
+<div><dt>Telefon dan laptop</dt><dd>Log masuk dengan akaun yang sama, dan kerja anda sync antara peranti.</dd></div></dl></div></div>
+</div></div></section>
+
+<section class="band contoh" id="video"><div class="isi"><div class="kepala"><h2>Video Animasi</h2><p>Pilih satu contoh dan tonton di sini.</p></div>
+<div class="dua"><div class="main"><video id="vAnim" controls playsinline preload="none" poster="aset/video-haiwan.webp" src="aset/video-haiwan.mp4" aria-label="Contoh video animasi"></video></div>
+<div><h3>Untuk set induksi yang menarik</h3><p>Apps menyediakan skrip narasi dan arahan lengkap. Anda tampal arahan itu ke Claude, dan ia menghasilkan video animasi mengikut topik anda.</p><div class="pilih" id="pilihVideo" role="group" aria-label="Pilih contoh video"></div><p class="kecil">Suara narasi boleh ditambah melalui akaun ElevenLabs anda.</p></div></div>
+<h3 class="tajukgaya">Tujuh gaya animasi untuk dipilih</h3>
+<ul class="gaya" id="gaya" aria-label="Tujuh gaya animasi"></ul>
+</div></section>
+
+<section class="band mainan" id="game"><div class="isi"><div class="kepala"><h2>Game PdP</h2><p>Cuba main contoh game ini sekarang.</p></div>
+<div class="dua"><div class="main game" id="kotakGame"><img src="aset/game-padankan.webp" alt="" loading="lazy"><button id="mainGame" aria-label="Main game contoh"><span class="btn">Main game ini</span></button></div>
+<div><h3>12 jenis game untuk skrin kelas</h3><p>Pilih topik dari DSKP dan jenis game. Murid bermain dalam kumpulan, dan markah dikira pada skrin.</p>
+<ul class="senarai" id="jenis"></ul><p class="kecil">Contoh: Pernafasan Haiwan. Ada muzik, tema bergerak, dan boleh dimuat turun untuk kelas tanpa internet.</p></div></div>
+</div></section>
+
+<section class="band cara" id="cara"><div class="isi dalam"><video controls playsinline preload="none" poster="aset/video-apps.webp" src="aset/video-apps.mp4" aria-label="Video pengenalan Apps Praktikum"></video><div><h2>RPH siap dalam empat langkah</h2>
+<ol class="langkah"><li><span><b>Pilih format dan topik</b>Pilih format OUM, kemudian SK dan SP dari DSKP.</span></li><li><span><b>Salin arahan</b>Apps menulis arahan AI yang lengkap untuk kelas anda.</span></li><li><span><b>Tampal ke ChatGPT atau Claude</b>Guna akaun AI anda sendiri, kemudian salin jawapannya.</span></li><li><span><b>Tekan Susun RPH</b>RPH tersusun dalam format OUM, sedia untuk disunting dan dimuat turun.</span></li></ol>
+<p class="kecil">Kandungan AI ialah draf. Semak dan sesuaikan dengan murid anda sebelum digunakan. Nama dalam gambar dan video ialah contoh.</p></div></div></section>
+
+<section class="band beli" id="beli"><div class="isi dalam"><div class="bayar"><h2>Dapatkan akaun anda</h2><div class="tag"><b data-harga></b><s data-biasa></s></div><p>Harga promosi untuk <span data-had></span> pembeli pertama. Satu akaun untuk seorang pengguna.</p>
+<div class="qr"><img src="aset/qr-tng.png" width="442" height="492" alt="Kod QR bayaran Touch 'n Go eWallet"><b>NUR ANIS BINTI MOHD ARIFFIN</b><span class="kecil">Touch 'n Go eWallet atau mana-mana apps bank</span><br><a href="aset/qr-tng.png" download="QR-Apps-Praktikum.png">Simpan gambar QR</a></div>
+<p>Guna telefon? Simpan gambar QR, kemudian buka gambar itu dari galeri dalam apps bank atau eWallet anda.</p></div>
+<form id="borang" novalidate><h3>Selepas bayar, isi borang ini</h3>
+<label for="nama">Nama penuh<input id="nama" name="nama" autocomplete="name" maxlength="120" required><span class="salah"></span></label>
+<label for="telefon">No. telefon (WhatsApp)<input id="telefon" name="telefon" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" required><span class="salah"></span></label>
+<label for="emel">Emel (untuk terima username dan password)<span class="penting" id="notaEmel">SILA PASTIKAN EMEL ANDA BETUL DAN TEPAT<small>untuk mengelak masalah menghantar username dan password.</small></span><input id="emel" aria-describedby="notaEmel" name="emel" type="email" autocomplete="email" maxlength="120" required><span class="salah"></span></label>
+<label for="semester">Anda pelajar PGDT OUM<select id="semester" name="semester" required><option value="">Pilih semester</option><option>Bakal semester 1</option><option>Bakal semester 2</option><option>Bakal semester 3</option></select><span class="salah"></span></label>
+<label for="akaun">Nama akaun bank anda (yang digunakan untuk bayaran)<small>Jika bayar guna akaun sendiri, tulis nama penuh anda. Jika guna akaun syarikat atau akaun orang lain, tulis nama pemilik akaun itu.</small><input id="akaun" name="akaun" maxlength="120" placeholder="Contoh: SITI AMINAH BINTI ALI" required><span class="salah"></span></label>
+<figure class="resit"><figcaption>Di mana nak ambil nama ini? Buka QR anda sendiri dalam apps bank atau eWallet. Nama akaun tertulis di atas kod QR itu.</figcaption><div aria-hidden="true"><b>Apps bank anda</b><strong>SITI AMINAH BINTI ALI</strong><svg viewBox="0 0 21 9" width="190" shape-rendering="crispEdges"><path fill="#c9355f" d="M0 0h7v7H0zM14 0h7v7h-7zM8 0h1v2h1v1H8zM11 0h2v1h-1v2h-1zM9 4h2v1h2v1h-2v1H9zM8 7h2v1h1v1H8zM12 7h2v1h-2zM0 8h2v1H0zM4 8h2v1H4zM16 8h1v1h-1zM19 8h2v1h-2z"/><path fill="#fff" d="M1 1h5v5H1zM15 1h5v5h-5z"/><path fill="#c9355f" d="M2 2h3v3H2zM16 2h3v3h-3z"/></svg></div></figure>
+<label for="bukti">Bukti bayaran (pilihan)<small>Gambar atau PDF resit, maksimum 5 MB</small><input id="bukti" name="bukti" type="file" accept="image/*,application/pdf"><span class="salah"></span></label>
+<p class="wasap">Sekiranya tidak dapat muat naik resit, sila <a data-wasap target="_blank" rel="noopener">WhatsApp Anis</a></p>
+<div class="madu" aria-hidden="true"><label>Laman web<input id="laman" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn" id="hantar">Hantar</button><div id="hasil" role="status" hidden></div>
+<p class="kecil">Maklumat ini digunakan untuk menyemak bayaran dan menghantar akaun anda. Selepas disahkan, nama ringkas anda (contoh: Siti Aminah......) dipaparkan di website ini.</p></form></div></section>
+
+<section class="band"><div class="isi"><div class="kepala"><h2>Soalan lazim</h2></div>
+<details open><summary>Bila saya terima username dan password?</summary><p>Selepas bayaran anda disemak dan disahkan. Akaun dihantar ke emel yang anda isi. Semak juga folder Spam.</p></details>
+<details><summary>Boleh guna di telefon dan laptop?</summary><p>Boleh. Apps dibuka melalui pelayar di iPhone, iPad, Android, Windows dan MacBook, dan boleh diletakkan pada skrin utama. Panduan pemasangan disertakan.</p></details>
+<details><summary>Perlukah saya melanggan AI?</summary><p>Anda perlukan akaun ChatGPT atau Claude sendiri. Akaun percuma mereka boleh digunakan untuk RPH, tetapi ada had penggunaan harian. Suara narasi video pula memerlukan akaun ElevenLabs.</p></details>
+<details><summary>Boleh kongsi akaun dengan kawan?</summary><p>Tidak. Setiap akaun untuk seorang pengguna sahaja, kerana RPH, jurnal dan rekod murid disimpan dalam akaun itu.</p></details>
+<details><summary>Adakah ini apps rasmi OUM?</summary><p>Bukan. Apps ini dibina secara persendirian untuk guru pelatih. Format dan logo OUM hanya digunakan pada borang praktikum.</p></details>
+</div></section>
+<footer><div class="isi"><div><b>Apps Praktikum</b><br>Teman digital guru pelatih. Bukan apps rasmi OUM.</div><div>Sudah ada akaun? <a href="https://nuranisariffin.github.io/apps-praktikum/">Buka apps</a><br>© 2026 Nur Anis Ariffin · BluePenA+™</div></div></footer>
+
+<aside class="pembeli" id="pembeli" aria-label="Pembeli Apps Praktikum"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="21" fill="#2f7d5b"/><path d="M12 21.5l6 6 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b id="pbNama"></b><span id="pbTeks"></span></div><button type="button" id="pbTutup" aria-label="Tutup senarai pembeli">×</button></aside>
+<script>
+{
+// ===== TETAPAN: tukar di sini sahaja =====
+const TETAPAN = {
+  harga: "RM35", biasa: "RM50", had: "100",
+  // URL web app daripada Apps Script (berakhir dengan /exec). Selagi kosong, borang tidak menghantar apa-apa.
+  hantarKe: "https://script.google.com/macros/s/AKfycbxOxcLl64XEijkcBXiu3oZljfrLIM9sidhYyfa7HgGQpaUwknQE2E1TEwOBVeeW2SAN/exec",
+  wasap: "60134036764", // nombor WhatsApp Anis, bermula 60, tanpa tanda + atau ruang
+  borangGoogle: "https://forms.gle/NhUpnfL5SMv8Zg3n8",
+};
+const $ = (id) => document.getElementById(id);
+for (const k of ["harga", "biasa", "had"]) document.querySelectorAll(`[data-${k}]`).forEach((e) => (e.textContent = TETAPAN[k]));
+$("jenis").innerHTML = ["Padankan","Pilih kad gambar","Roda berputar","Kotak misteri","Asingkan kumpulan","Susun urutan","Betul atau salah","Kad memori","Teka gambar","Cari perkataan","Susun huruf","Tangga dan ular"].map((x) => `<li>${x}</li>`).join("");
+$("gaya").innerHTML = [["anime","Anime"],["cartoon","Cartoon"],["pixel","Pixel Art"],["flat","Flat Vector"],["comic","Comic Book"],["lowpoly","Retro Low Poly"],["story","Storybook"]].map(([f, n]) => `<li><img src="aset/gaya-${f}.webp" width="480" height="300" loading="lazy" alt="">${n}</li>`).join("");
+const VIDEO = [["haiwan", "Anak banyak dan anak sedikit", "Sains, 19 saat"], ["tenaga", "Aliran tenaga dalam ekosistem", "Sains, 45 saat"], ["haba", "Ke mana haba mengalir?", "Sains, 1 minit"], ["nombor", "Tulis nombor dengan perkataan", "Matematik, 1 minit 16 saat"]];
+$("pilihVideo").innerHTML = VIDEO.map(([f, n, k], i) => `<button type="button" data-v="${f}" aria-pressed="${!i}"><img src="aset/video-${f}.webp" width="1280" height="720" loading="lazy" alt=""><span>${n}<small>${k}</small></span></button>`).join("");
+$("pilihVideo").onclick = (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  for (const x of $("pilihVideo").children) x.setAttribute("aria-pressed", x === b);
+  const v = $("vAnim"); v.poster = `aset/video-${b.dataset.v}.webp`; v.src = `aset/video-${b.dataset.v}.mp4`; v.play().catch(() => {});
+};
+$("mainGame").onclick = () => { const f = document.createElement("iframe"); f.src = "contoh-game.html"; f.title = "Game contoh: Organ Pernafasan Haiwan"; f.allow = "fullscreen; autoplay"; $("kotakGame").replaceChildren(f); };
+
+// ===== Nama pembeli yang muncul bergilir-gilir =====
+// Nama datang dari Sheet: hanya pembeli yang disahkan, dan namanya sudah dipendekkan.
+{
+  const kotak = $("pembeli"); let senarai = [], n = 0, jam = 0, borangNampak = false, contoh = false;
+  const muncul = () => {
+    if (senarai.length && !borangNampak && !document.hidden) {
+      $("pbNama").textContent = senarai[n++ % senarai.length];
+      $("pbTeks").textContent = "berjaya membeli Apps Praktikum" + (contoh ? " (contoh sahaja)" : "");
+      kotak.classList.add("ada");
+      setTimeout(() => kotak.classList.remove("ada"), 5000);
+    }
+    jam = setTimeout(muncul, 8000);
+  };
+  const ambil = async () => {
+    if (!TETAPAN.hantarKe) { contoh = true; senarai = ["Siti Aminah......", "Muhammad Hakim......", "Kavitha......"]; return; }
+    try { const d = await (await fetch(TETAPAN.hantarKe + "?senarai=1")).json(); if (Array.isArray(d.nama)) senarai = d.nama.map(String); } catch (e) {}
+  };
+  // Disembunyikan semasa borang kelihatan, supaya tidak menutup ruangan yang sedang diisi.
+  new IntersectionObserver((x) => { borangNampak = x[0].isIntersecting; if (borangNampak) kotak.classList.remove("ada"); }).observe($("borang"));
+  $("pbTutup").onclick = () => { clearTimeout(jam); clearInterval(segar); kotak.classList.remove("ada"); senarai = []; };
+  const segar = setInterval(ambil, 120000);
+  ambil().then(() => { jam = setTimeout(muncul, 2500); });
+}
+
+// ===== Borang pembelian =====
+const linkWasap = (nama) => `https://wa.me/${TETAPAN.wasap}?text=` + encodeURIComponent(`Hai Anis, saya${nama ? " " + nama : ""} dah bayar untuk Apps Praktikum. Ini resit saya.`);
+document.querySelectorAll("[data-wasap]").forEach((a) => { a.href = linkWasap(""); });
+const F = $("borang"), medan = ["nama", "telefon", "emel", "semester", "akaun", "bukti"], HAD = 5 * 1024 * 1024;
+let rujukan = "";
+const ralat = (id) => {
+  const e = $(id), v = e.value.trim();
+  if (id === "bukti") {
+    const f = e.files[0];
+    if (!f) return ""; // pilihan: pembeli boleh WhatsApp resit
+    if (!/^image\//.test(f.type) && f.type !== "application/pdf") return "Fail mesti gambar atau PDF.";
+    return f.type === "application/pdf" && f.size > HAD ? "PDF ini melebihi 5 MB. Cuba muat naik screenshot resit." : "";
+  }
+  if (!v) return id === "semester" ? "Pilih semester anda." : "Ruangan ini perlu diisi.";
+  if (id === "emel" && !/^[^\s@,;<>"]+@[^\s@,;<>"]+\.[^\s@,;<>"]{2,}$/.test(v)) return "Semak semula emel ini.";
+  if (id === "telefon" && !/^\d{9,13}$/.test(v.replace(/[\s()+-]/g, ""))) return "Semak semula nombor telefon ini.";
+  return "";
+};
+const tunjuk = (id) => { const m = ralat(id), e = $(id); e.setAttribute("aria-invalid", !!m); e.parentElement.querySelector(".salah").textContent = m; return !m; };
+medan.forEach((id) => {
+  // Ralat dibuang semasa menaip, supaya butang Hantar tidak beralih ketika ditekan.
+  $(id).addEventListener("input", () => { rujukan = ""; if ($(id).getAttribute("aria-invalid") === "true") tunjuk(id); });
+  $(id).addEventListener("change", () => tunjuk(id));
+});
+const papar = (teks, ok, pautan) => {
+  const h = $("hasil"); h.hidden = false; h.className = ok ? "ok" : ""; h.textContent = teks;
+  if (pautan) { const a = document.createElement("a"); a.href = TETAPAN.borangGoogle; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Isi melalui Google Form"; h.append(" ", a); }
+};
+const base64 = (b) => new Promise((ya, tidak) => { const r = new FileReader(); r.onload = () => ya(r.result.split(",")[1]); r.onerror = tidak; r.readAsDataURL(b); });
+// Gambar resit dikecilkan supaya cepat dihantar walaupun internet perlahan.
+async function sediaFail(f) {
+  if (f.type === "application/pdf") return { jenis: f.type, data: await base64(f) };
+  const url = URL.createObjectURL(f), g = new Image();
+  try { g.src = url; await g.decode(); } catch (e) { throw new Error("gambar"); } finally { URL.revokeObjectURL(url); }
+  const s = Math.min(1, 1800 / Math.max(g.naturalWidth, g.naturalHeight)), c = document.createElement("canvas");
+  c.width = Math.round(g.naturalWidth * s); c.height = Math.round(g.naturalHeight * s);
+  const x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height); x.drawImage(g, 0, 0, c.width, c.height);
+  return { jenis: "image/jpeg", data: await base64(await new Promise((r) => c.toBlob(r, "image/jpeg", 0.85))) };
+}
+F.addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const salah = medan.filter((id) => !tunjuk(id));
+  if (salah.length) return $(salah[0]).focus();
+  if (!TETAPAN.hantarKe) return papar("Ini pratonton. Borang lengkap, tetapi belum dihantar ke mana-mana.", false);
+  const b = $("hantar"); b.disabled = true; b.textContent = "Sedang dihantar..."; $("hasil").hidden = true;
+  try {
+    // Rujukan yang sama dipakai jika pembeli cuba semula, supaya tiada baris berganda.
+    rujukan ||= Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+    const d = { rujukan, laman: $("laman").value, bukti: $("bukti").files[0] ? await sediaFail($("bukti").files[0]) : null }, adaBukti = !!d.bukti;
+    for (const id of medan.slice(0, 5)) d[id] = $(id).value.trim();
+    const r = await (await fetch(TETAPAN.hantarKe, { method: "POST", body: JSON.stringify(d) })).json();
+    if (!r.ok) throw new Error(r.mesej || "pelayan");
+    papar("Terima kasih! Maklumat anda sudah diterima. Username dan password akan dihantar ke " + d.emel + " selepas bayaran disahkan. Semak juga folder Spam." + (adaBukti ? "" : " Sila WhatsApp resit bayaran kepada Anis."), true);
+    if (!adaBukti) $("hasil").append(" ", Object.assign(document.createElement("a"), { href: linkWasap(d.nama), target: "_blank", rel: "noopener", textContent: "Buka WhatsApp" }));
+    F.reset(); rujukan = "";
+  } catch (e) {
+    if (e.message === "gambar") papar("Gambar ini tidak dapat dibuka. Cuba muat naik screenshot resit.", false);
+    else papar("Maaf, borang tidak dapat dihantar. Maklumat anda masih ada di sini, jadi cuba tekan Hantar sekali lagi.", false, true);
+  } finally { b.disabled = false; b.textContent = "Hantar"; }
+});
+}
+</script></body></html>
