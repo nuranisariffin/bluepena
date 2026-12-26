@@ -38,8 +38,8 @@ nav a{color:#fff;text-decoration:none;font-weight:700;padding:10px 0}nav .jenama
 .cara .dalam{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center}.cara video{border-radius:24px;aspect-ratio:9/16;width:100%;background:var(--hijau)}
 ol.langkah{list-style:none;counter-reset:n;margin:30px 0 24px;padding:0;display:grid;gap:20px}ol.langkah li{counter-increment:n;display:grid;grid-template-columns:46px 1fr;gap:16px}ol.langkah li::before{content:counter(n);width:46px;height:46px;border-radius:50%;background:var(--kuning);display:grid;place-items:center;font:600 21px Fredoka}ol.langkah b{font-size:18px;display:block}
 .beli{background:var(--hijau);color:#fff}.beli .dalam{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
-.bayar{display:grid;gap:18px;justify-items:start}.tag{display:flex;align-items:baseline;gap:16px;font-family:Fredoka}.tag b{font-size:76px;line-height:1;color:var(--kuning);font-weight:600}.tag s{font-size:28px;opacity:.75}
-.qr{background:#fff;color:var(--ink);border-radius:24px;padding:20px;text-align:center;width:min(300px,100%)}.qr img{width:100%;border-radius:10px}.qr b{display:block;margin-top:10px;line-height:1.3}.qr a{color:var(--daun);font-weight:800;display:inline-block;padding:10px 0 2px}
+.bayar{display:grid;gap:18px;justify-items:start}.tag{display:flex;flex-wrap:wrap;align-items:baseline;gap:16px;font-family:Fredoka}.tag b{font-size:76px;line-height:1;color:var(--kuning);font-weight:600}.tag s{font-size:28px;opacity:.75}
+.tag span{font-size:24px}.tempoh{background:#ffe08a;color:var(--ink);border-radius:22px;padding:20px 22px;display:grid;gap:12px}.tempoh ul{margin:0;padding-left:20px;display:grid;gap:8px}.ingat{font-weight:700}.ingat a{color:var(--daun);font-weight:800}details{scroll-margin-top:90px}.qr{background:#fff;color:var(--ink);border-radius:24px;padding:20px;text-align:center;width:min(300px,100%)}.qr img{width:100%;border-radius:10px}.qr b{display:block;margin-top:10px;line-height:1.3}.qr a{color:var(--daun);font-weight:800;display:inline-block;padding:10px 0 2px}
 form{background:var(--krim);color:var(--ink);border-radius:28px;padding:clamp(20px,3vw,38px);display:grid;gap:18px}label{display:grid;gap:6px;font-weight:800}label small{font-weight:600;color:var(--lembut);font-size:14px}
 input,select{font:600 17px Nunito,sans-serif;color:var(--ink);width:100%;min-height:50px;padding:10px 14px;border:2px solid #b9cbbb;border-radius:14px;background:#fff}input:focus,select:focus{border-color:var(--daun);outline:3px solid #2f7d5b44;outline-offset:0}
 input[aria-invalid=true],select[aria-invalid=true]{border-color:#c0392b}.salah{color:#a93226;font-weight:700;font-size:15px}.salah:empty{display:none}input[type=file]{padding:9px}input[type=file]::file-selector-button{font:700 15px Nunito;border:0;border-radius:10px;background:var(--pudina);color:var(--tua);padding:7px 14px;margin-right:12px}
@@ -61,7 +61,7 @@ footer{background:var(--tua);color:#dbe8dd;padding:36px max(5vw,18px)}footer .is
 <header class="band hero" id="mula"><div class="isi"><div class="kata">
 <h1>Semua kerja praktikum, siap dalam satu apps</h1>
 <p>RPH ikut format OUM, jurnal, kehadiran 240 jam dan e-Portfolio. Termasuk video animasi dan game untuk kelas anda.</p>
-<p class="harga"><b data-harga></b> untuk <span data-had></span> pembeli pertama. Harga biasa <span data-biasa></span>.</p>
+<p class="harga"><b data-harga></b> untuk 6 bulan. Harga promosi <span data-had></span> pembeli pertama, harga biasa <span data-biasa></span>.</p>
 <div class="aksi"><a class="btn" href="#beli">Beli sekarang</a><a class="btn g" href="#game">Cuba contoh game</a></div></div>
 <div class="gambar"><div class="skrin"><img src="aset/game-padankan.webp" width="1280" height="720" alt="Game padankan haiwan dengan organ pernafasan pada skrin kelas"></div><img class="fon" src="aset/fon-utama.webp" width="596" height="1158" alt="Laman utama Apps Praktikum di telefon, dengan jadual waktu"></div>
 </div></header>
@@ -108,7 +108,11 @@ footer{background:var(--tua);color:#dbe8dd;padding:36px max(5vw,18px)}footer .is
 <ol class="langkah"><li><span><b>Pilih format dan topik</b>Pilih format OUM, kemudian SK dan SP dari DSKP.</span></li><li><span><b>Salin arahan</b>Apps menulis arahan AI yang lengkap untuk kelas anda.</span></li><li><span><b>Tampal ke ChatGPT atau Claude</b>Guna akaun AI anda sendiri, kemudian salin jawapannya.</span></li><li><span><b>Tekan Susun RPH</b>RPH tersusun dalam format OUM, sedia untuk disunting dan dimuat turun.</span></li></ol>
 <p class="kecil">Kandungan AI ialah draf. Semak dan sesuaikan dengan murid anda sebelum digunakan. Nama dalam gambar dan video ialah contoh.</p></div></div></section>
 
-<section class="band beli" id="beli"><div class="isi dalam"><div class="bayar"><h2>Dapatkan akaun anda</h2><div class="tag"><b data-harga></b><s data-biasa></s></div><p>Harga promosi untuk <span data-had></span> pembeli pertama. Satu akaun untuk seorang pengguna.</p>
+<section class="band beli" id="beli"><div class="isi dalam"><div class="bayar"><h2>Dapatkan akaun anda</h2><div class="tag"><b data-harga></b><span>untuk 6 bulan</span><s data-biasa></s></div><p>Harga promosi untuk <span data-had></span> pembeli pertama. Satu akaun untuk seorang pengguna.</p>
+<div class="tempoh"><h3>Akaun boleh digunakan selama 6 bulan</h3><ul>
+<li data-awal><b>Akaun dibuat sebelum 11 Januari 2027:</b> kiraan bermula 11 Januari dan tamat 11 Julai 2027. Hari sebelum 11 Januari tidak ditolak daripada 6 bulan anda.</li>
+<li><b>Akaun dibuat <span data-awal>pada atau selepas 11 Januari 2027</span><span data-lepas hidden>selepas bayaran disahkan</span>:</b> 6 bulan dari tarikh akaun dibuat.</li>
+<li><b>Selepas tamat:</b> apps tidak boleh dibuka, tetapi kerja anda tidak dipadam. Bayar semula jika mahu sambung.</li></ul></div>
 <div class="qr"><img src="aset/qr-tng.png" width="442" height="492" alt="Kod QR bayaran Touch 'n Go eWallet"><b>NUR ANIS BINTI MOHD ARIFFIN</b><span class="kecil">Touch 'n Go eWallet atau mana-mana apps bank</span><br><a href="aset/qr-tng.png" download="QR-Apps-Praktikum.png">Simpan gambar QR</a></div>
 <p>Guna telefon? Simpan gambar QR, kemudian buka gambar itu dari galeri dalam apps bank atau eWallet anda.</p></div>
 <form id="borang" novalidate><h3>Selepas bayar, isi borang ini</h3>
@@ -121,11 +125,14 @@ footer{background:var(--tua);color:#dbe8dd;padding:36px max(5vw,18px)}footer .is
 <label for="bukti">Bukti bayaran (pilihan)<small>Gambar atau PDF resit, maksimum 5 MB</small><input id="bukti" name="bukti" type="file" accept="image/*,application/pdf"><span class="salah"></span></label>
 <p class="wasap">Sekiranya tidak dapat muat naik resit, sila <a data-wasap target="_blank" rel="noopener">WhatsApp Anis</a></p>
 <div class="madu" aria-hidden="true"><label>Laman web<input id="laman" tabindex="-1" autocomplete="off"></label></div>
+<p class="ingat">Akaun ini untuk 6 bulan, bukan selama-lamanya. <a href="#tempoh">Baca tentang tempoh</a></p>
 <button class="btn" id="hantar">Hantar</button><div id="hasil" role="status" hidden></div>
 <p class="kecil">Maklumat ini digunakan untuk menyemak bayaran dan menghantar akaun anda. Selepas disahkan, nama ringkas anda (contoh: Siti Aminah......) dipaparkan di website ini.</p></form></div></section>
 
 <section class="band"><div class="isi"><div class="kepala"><h2>Soalan lazim</h2></div>
 <details open><summary>Bila saya terima username dan password?</summary><p>Selepas bayaran anda disemak dan disahkan. Akaun dihantar ke emel yang anda isi. Semak juga folder Spam.</p></details>
+<details id="tempoh"><summary>Berapa lama akaun boleh digunakan?</summary><p>6 bulan. <span data-awal>Jika akaun dibuat sebelum 11 Januari 2027, tempoh dikira dari 11 Januari dan tamat 11 Julai 2027. Selepas itu, tempoh</span><span data-lepas hidden>Tempoh</span> dikira dari tarikh akaun dibuat, iaitu selepas bayaran disahkan. Apps akan mengingatkan anda 30 hari sebelum tamat.</p></details>
+<details><summary>Apa jadi pada kerja saya selepas 6 bulan?</summary><p>Anda tidak boleh membuka apps, tetapi RPH, jurnal dan rekod lain tidak dipadam. Untuk sambung, WhatsApp Anis dan buat bayaran semula. Sebaiknya muat turun fail penting dalam Word atau PDF sebelum tempoh tamat.</p></details>
 <details><summary>Boleh guna di telefon dan laptop?</summary><p>Boleh. Apps dibuka melalui pelayar di iPhone, iPad, Android, Windows dan MacBook, dan boleh diletakkan pada skrin utama. Panduan pemasangan disertakan.</p></details>
 <details><summary>Perlukah saya melanggan AI?</summary><p>Anda perlukan akaun ChatGPT atau Claude sendiri. Akaun percuma mereka boleh digunakan untuk RPH, tetapi ada had penggunaan harian. Suara narasi video pula memerlukan akaun ElevenLabs.</p></details>
 <details><summary>Boleh kongsi akaun dengan kawan?</summary><p>Tidak. Setiap akaun untuk seorang pengguna sahaja, kerana RPH, jurnal dan rekod murid disimpan dalam akaun itu.</p></details>
@@ -184,6 +191,12 @@ $("mainGame").onclick = () => { const f = document.createElement("iframe"); f.sr
 // ===== Borang pembelian =====
 const linkWasap = (nama) => `https://wa.me/${TETAPAN.wasap}?text=` + encodeURIComponent(`Hai Anis, saya${nama ? " " + nama : ""} dah bayar untuk Apps Praktikum. Ini resit saya.`);
 document.querySelectorAll("[data-wasap]").forEach((a) => { a.href = linkWasap(""); });
+// Ayat tentang 11 Januari 2027 hilang sendiri selepas tarikh itu.
+if (Date.now() >= Date.parse("2027-01-11T00:00:00+08:00")) {
+  document.querySelectorAll("[data-awal]").forEach((e) => (e.hidden = true));
+  document.querySelectorAll("[data-lepas]").forEach((e) => (e.hidden = false));
+}
+document.querySelector('a[href="#tempoh"]').onclick = () => { $("tempoh").open = true; };
 const F = $("borang"), medan = ["nama", "telefon", "emel", "semester", "akaun", "bukti"], HAD = 5 * 1024 * 1024;
 let rujukan = "";
 const ralat = (id) => {
