@@ -111,7 +111,8 @@ footer{background:var(--tua);color:#dbe8dd;padding:36px max(5vw,18px)}footer .is
 <section class="band beli" id="beli"><div class="isi dalam"><div class="bayar"><h2>Dapatkan akaun anda</h2><div class="tag"><b data-harga></b><span>untuk 6 bulan</span><s data-biasa></s></div><p>Harga promosi untuk <span data-had></span> pembeli pertama. Satu akaun untuk seorang pengguna.</p>
 <div class="tempoh"><h3>Akaun boleh digunakan selama 6 bulan</h3><ul>
 <li data-awal><b>Akaun dibuat sebelum 11 Januari 2027:</b> kiraan bermula 11 Januari dan tamat 11 Julai 2027. Hari sebelum 11 Januari tidak ditolak daripada 6 bulan anda.</li>
-<li><b>Akaun dibuat <span data-awal>pada atau selepas 11 Januari 2027</span><span data-lepas hidden>selepas bayaran disahkan</span>:</b> 6 bulan dari tarikh akaun dibuat.</li>
+<li data-sem2><b>Pelajar semester 2 yang beli sebelum 1 Mei 2027:</b> boleh guna terus, tetapi kiraan bermula 1 Mei dan tamat 1 November 2027. Tarikh ini boleh berubah jika tarikh mula praktikum berubah.</li>
+<li><b>Akaun dibuat <span data-awal>pada atau selepas 11 Januari 2027</span><span data-lepas hidden>selepas bayaran disahkan</span>:</b> 6 bulan dari tarikh akaun dibuat<span data-sem2>, kecuali pelajar semester 2 di atas</span>.</li>
 <li><b>Selepas tamat:</b> apps tidak boleh dibuka, tetapi kerja anda tidak dipadam. Bayar semula jika mahu sambung.</li></ul></div>
 <div class="qr"><img src="aset/qr-tng.png" width="442" height="492" alt="Kod QR bayaran Touch 'n Go eWallet"><b>NUR ANIS BINTI MOHD ARIFFIN</b><span class="kecil">Touch 'n Go eWallet atau mana-mana apps bank</span><br><a href="aset/qr-tng.png" download="QR-Apps-Praktikum.png">Simpan gambar QR</a></div>
 <p>Guna telefon? Simpan gambar QR, kemudian buka gambar itu dari galeri dalam apps bank atau eWallet anda.</p></div>
@@ -131,7 +132,7 @@ footer{background:var(--tua);color:#dbe8dd;padding:36px max(5vw,18px)}footer .is
 
 <section class="band"><div class="isi"><div class="kepala"><h2>Soalan lazim</h2></div>
 <details open><summary>Bila saya terima username dan password?</summary><p>Selepas bayaran anda disemak dan disahkan. Akaun dihantar ke emel yang anda isi. Semak juga folder Spam.</p></details>
-<details id="tempoh"><summary>Berapa lama akaun boleh digunakan?</summary><p>6 bulan. <span data-awal>Jika akaun dibuat sebelum 11 Januari 2027, tempoh dikira dari 11 Januari dan tamat 11 Julai 2027. Selepas itu, tempoh</span><span data-lepas hidden>Tempoh</span> dikira dari tarikh akaun dibuat, iaitu selepas bayaran disahkan. Apps akan mengingatkan anda 30 hari sebelum tamat.</p></details>
+<details id="tempoh"><summary>Berapa lama akaun boleh digunakan?</summary><p>6 bulan. <span data-awal>Jika akaun dibuat sebelum 11 Januari 2027, tempoh dikira dari 11 Januari dan tamat 11 Julai 2027. Selepas itu, tempoh</span><span data-lepas hidden>Tempoh</span> dikira dari tarikh akaun dibuat, iaitu selepas bayaran disahkan. <span data-sem2>Bagi pelajar semester 2 yang beli sebelum 1 Mei 2027, tempoh dikira dari 1 Mei dan tamat 1 November 2027. </span>Apps akan mengingatkan anda 30 hari sebelum tamat.</p></details>
 <details><summary>Apa jadi pada kerja saya selepas 6 bulan?</summary><p>Anda tidak boleh membuka apps, tetapi RPH, jurnal dan rekod lain tidak dipadam. Untuk sambung, WhatsApp Anis dan buat bayaran semula. Sebaiknya muat turun fail penting dalam Word atau PDF sebelum tempoh tamat.</p></details>
 <details><summary>Boleh guna di telefon dan laptop?</summary><p>Boleh. Apps dibuka melalui pelayar di iPhone, iPad, Android, Windows dan MacBook, dan boleh diletakkan pada skrin utama. Panduan pemasangan disertakan.</p></details>
 <details><summary>Perlukah saya melanggan AI?</summary><p>Anda perlukan akaun ChatGPT atau Claude sendiri. Akaun percuma mereka boleh digunakan untuk RPH, tetapi ada had penggunaan harian. Suara narasi video pula memerlukan akaun ElevenLabs.</p></details>
@@ -196,6 +197,8 @@ if (Date.now() >= Date.parse("2027-01-11T00:00:00+08:00")) {
   document.querySelectorAll("[data-awal]").forEach((e) => (e.hidden = true));
   document.querySelectorAll("[data-lepas]").forEach((e) => (e.hidden = false));
 }
+// Begitu juga ayat semester 2, selepas 1 Mei 2027.
+if (Date.now() >= Date.parse("2027-05-01T00:00:00+08:00")) document.querySelectorAll("[data-sem2]").forEach((e) => (e.hidden = true));
 document.querySelector('a[href="#tempoh"]').onclick = () => { $("tempoh").open = true; };
 const F = $("borang"), medan = ["nama", "telefon", "emel", "semester", "akaun", "bukti"], HAD = 5 * 1024 * 1024;
 let rujukan = "";
