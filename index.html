@@ -62,6 +62,7 @@ footer{background:var(--tua);color:#dbe8dd;padding:36px max(5vw,18px)}footer .is
 <h1>Semua kerja praktikum, siap dalam satu apps</h1>
 <p>RPH ikut format OUM, jurnal, kehadiran 240 jam dan e-Portfolio. Termasuk video animasi dan game untuk kelas anda.</p>
 <p class="harga"><b data-harga></b> untuk 6 bulan. Harga promosi <span data-had></span> pembeli pertama, harga biasa <span data-biasa></span>.</p>
+<p><b>Hanya untuk pelajar yang akan praktikum semester Januari 2027.</b></p>
 <div class="aksi"><a class="btn" href="#beli">Beli sekarang</a><a class="btn g" href="#game">Cuba contoh game</a></div></div>
 <div class="gambar"><div class="skrin"><img src="aset/game-padankan.webp" width="1280" height="720" alt="Game padankan haiwan dengan organ pernafasan pada skrin kelas"></div><img class="fon" src="aset/fon-utama.webp" width="596" height="1158" alt="Laman utama Apps Praktikum di telefon, dengan jadual waktu"></div>
 </div></header>
@@ -109,6 +110,7 @@ footer{background:var(--tua);color:#dbe8dd;padding:36px max(5vw,18px)}footer .is
 <p class="kecil">Kandungan AI ialah draf. Semak dan sesuaikan dengan murid anda sebelum digunakan. Nama dalam gambar dan video ialah contoh.</p></div></div></section>
 
 <section class="band beli" id="beli"><div class="isi dalam"><div class="bayar"><h2>Dapatkan akaun anda</h2><div class="tag"><b data-harga></b><span>untuk 6 bulan</span><s data-biasa></s></div><p>Harga promosi untuk <span data-had></span> pembeli pertama. Satu akaun untuk seorang pengguna.</p>
+<div class="tempoh" id="syarat"><h3>Hanya untuk praktikum semester Januari 2027</h3><p style="margin:0">Apps ini hanya untuk pelajar yang akan praktikum semester Januari 2027. <b>Pelajar semester 2:</b> belum dibuka untuk anda, jadi sila jangan buat bayaran.</p></div>
 <div class="tempoh"><h3>Akaun boleh digunakan selama 6 bulan</h3><ul>
 <li data-awal><b>Akaun dibuat sebelum 11 Januari 2027:</b> kiraan bermula 11 Januari dan tamat 11 Julai 2027. Hari sebelum 11 Januari tidak ditolak daripada 6 bulan anda.</li>
 <li><b>Akaun dibuat <span data-awal>pada atau selepas 11 Januari 2027</span><span data-lepas hidden>selepas bayaran disahkan</span>:</b> 6 bulan dari tarikh akaun dibuat.</li>
@@ -208,6 +210,7 @@ const ralat = (id) => {
     return f.type === "application/pdf" && f.size > HAD ? "PDF ini melebihi 5 MB. Cuba muat naik screenshot resit." : "";
   }
   if (!v) return id === "semester" ? "Pilih semester anda." : "Ruangan ini perlu diisi.";
+  if (id === "semester" && /2$/.test(v)) return "Maaf, belum dibuka untuk pelajar semester 2. Jika sudah bayar, sila WhatsApp Anis.";
   if (id === "emel" && !/^[^\s@,;<>"]+@[^\s@,;<>"]+\.[^\s@,;<>"]{2,}$/.test(v)) return "Semak semula emel ini.";
   if (id === "telefon" && !/^\d{9,13}$/.test(v.replace(/[\s()+-]/g, ""))) return "Semak semula nombor telefon ini.";
   return "";
